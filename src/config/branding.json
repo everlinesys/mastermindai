@@ -1,79 +1,75 @@
 {
   "default": {
-    "siteName": "LexAcademy",
-    "tagline": "Professional Legal Education for Modern Practitioners",
-
-    "primaryColor": "#2b6cb0",
+    "siteName": "MasterMind AI",
+    "tagline": "Learn AI the Easy Way — No Education Needed",
+    "YoutubevideoId": "AFrgl5czWug",
+    "primaryColor": "#2543eb",
     "theme": "formalLight",
 
-    "logo": "/lexacademy-logo.png",
+    "logo": "https://ugc.production.linktr.ee/30a03fa8-2a17-42fb-a926-7c0e23e85ceb_Mastermind-AI-new-Logo.png?io=true&size=avatar-v3_0",
     "students": "5K",
 
     "colors": {
-      "primary": "#2b6cb0",
+      "primary": "#2563eb",
       "accent": "white"
     },
 
     "hero": {
-      "title": "Master Law with Confidence.",
-      "subtitle": "Industry-focused legal training designed for law students, junior advocates, and legal professionals preparing for real-world practice.",
-      "image": "/hero.jpg",
+      "title": "Learn ChatGPT & AI Tools From Zero.",
+      "subtitle": "MasterMind AI helps anyone — even without education — learn how to use ChatGPT, AI tools, and automation to earn money, work smarter, and grow in the digital world.",
+      "image": "https://scontent.fcok10-4.fna.fbcdn.net/v/t39.30808-6/639235386_122151719768730712_8764591369609773237_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=13d280&_nc_ohc=Pbu1v38PENIQ7kNvwFTw3XO&_nc_oc=Adn7HPBuU2QfXYEdj2ZwmuxfJIDm_ZSYshs_OgItbGrBZ--SMw5AQ4rBajvPAuGU4oICdojIqpbQ-K0qxUwUp2R_&_nc_zt=23&_nc_ht=scontent.fcok10-4.fna&_nc_gid=sPCfYkmhSTpbUaMi-l7OOA&oh=00_AfvM02GsjWWByR3E5QHD6uS8gNR8pQigq3EC49rvCc9cwQ&oe=69A61BCA",
 
-    
-      "bunnyVideoId": "231392af-8a40-4586-9879-897d3f02b853",
-      "poster": "/law-hero.png"
+      "bunnyVideoId": "b1c9b7d2-4a1e-4f44-8c6a-2f3b1a8a9d01",
+      "poster": "/ai-hero-poster.png"
     },
 
     "preview": {
-      "badge": "Trusted Legal Training",
-      "title": "Practical Legal Learning",
-      "highlight": "Built for Real Practice.",
-      "description": "Structured courses covering core legal concepts, procedural law, drafting skills, and case-based learning — guided by experienced legal professionals.",
+      "badge": "AI Training for Everyone",
+      "title": "If you can use a phone, you can learn AI.",
+      "highlight": "No English. No Coding. No Degree Required.",
+      "description": "Our step-by-step training is designed for absolute beginners. We teach in simple language with real-life examples so anyone can understand and start using AI tools like ChatGPT for business, jobs, and daily life.",
 
-      
-      "bunnyVideoId": "231392af-8a40-4586-9879-897d3f02b853",
+      "bunnyVideoId": "b1c9b7d2-4a1e-4f44-8c6a-2f3b1a8a9d01",
+      "libraryId": "801245",
+      "poster": "/ai-hero-poster.png",
 
-     
-      "libraryId": "594138",
-
-      "poster": "/law-hero.png",
-
-      "videoUrl": "https://youtu.be/8nOOE8ZAzqU?si=YyWEkz_gvDEUAK6E",
-
+      "videoUrl": "https://youtu.be/AFrgl5czWug",
+      "YoutubevideoId": "bNHFW_jfgkk?si=BL4S70FHwf-3gHCL",
       "perks": [
-        { "value": "PRACTICAL", "label": "Case-Based Learning" },
-        { "value": "EXPERT", "label": "Mentor-Led Sessions" }
+        { "value": "BEGINNER", "label": "Step-by-Step Guidance" },
+        { "value": "PRACTICAL", "label": "Real Life Use Cases" },
+        { "value": "EARNING", "label": "Learn How to Make Money Using AI" }
       ]
     },
 
     "reviews": [
       {
-        "name": "Adv. Neha George",
-        "role": "Junior Advocate",
+        "name": "Suresh Kumar",
+        "role": "Auto Driver",
         "rating": 5,
-        "text": "The drafting modules and procedural law explanations helped me gain confidence in real court work."
+        "text": "I never used computers before. Now I use ChatGPT daily to write messages and help my small business."
       },
       {
-        "name": "Rahul Krishnan",
-        "role": "Final Year Law Student",
+        "name": "Shahana",
+        "role": "Homemaker",
         "rating": 5,
-        "text": "Clear, practical, and focused on real legal skills — not just theory."
+        "text": "Very simple teaching style. I learned AI tools without any technical knowledge."
       },
       {
-        "name": "Adv. Anandhu Sundaran",
-        "role": "Litigation Associate",
+        "name": "Rafiq",
+        "role": "Shop Owner",
         "rating": 4,
-        "text": "Excellent refresher modules for procedural law and documentation."
+        "text": "Helped me create ads and posters using AI. My business improved."
       }
     ],
 
     "contact": {
-      "email": "support@lexacademy.in",
-      "phone": "+91 9400 690 911",
-      "whatsapp": "+91 9400 690 911",
+      "email": "support@mastermindai.in",
+      "phone": "+91 90000 00000",
+      "whatsapp": "+91 90000 00000",
       "address": "Kochi, Kerala, India",
-      "supportName": "Academic Support Team",
-      "image": "/law-hero.png"
+      "supportName": "MasterMind AI Support Team",
+      "image": "/ai-support.png"
     }
   }
 }

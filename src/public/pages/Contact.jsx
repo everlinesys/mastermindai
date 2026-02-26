@@ -2,11 +2,11 @@ import branding from "../../config/branding.json";
 
 export default function Contact() {
   return (
-    <div className="max-w-4xl mx-auto px-6 py-16 space-y-10">
+    <div className=" mx-auto px-6 py-16 space-y-10 bg-white text-gray-900">
 
       <div>
         <h1 className="text-3xl font-bold mb-2">
-          Contact {branding.companyName}
+          Contact {branding.default.siteName}
         </h1>
         <p className="text-gray-600">
           We’d love to hear from you.
@@ -21,7 +21,7 @@ export default function Contact() {
 
           <p>
             <span className="font-medium">Email:</span>{" "}
-            {branding.email}
+            {branding.default.contactEmail}
           </p>
 
           <p>
@@ -38,7 +38,7 @@ export default function Contact() {
             href={branding.whatsapp}
             target="_blank"
             rel="noreferrer"
-            className="inline-block mt-3 px-4 py-2 bg-green-600 text-white rounded-lg text-sm"
+            className="inline-block mt-3 px-4 py-2  text-white rounded-lg text-sm"
           >
             Chat on WhatsApp
           </a>

@@ -1,5 +1,6 @@
 import { useBranding } from "../../shared/hooks/useBranding";
 import VideoPlayer from "../../shared/video/VideoPlayer";
+import YouTubePlayer from "./YoutubePlayer";
 
 export default function PreviewVideo() {
   const brand = useBranding();
@@ -19,15 +20,22 @@ export default function PreviewVideo() {
       <div className="relative z-10 grid lg:grid-cols-2 gap-8 items-center">
 
         {/* 🎥 VIDEO — CLEAN */}
-        <div className="w-full">
+        {/* <div className="w-full">
           <VideoPlayer
             videoId={videoId}
             poster={poster}
           />
+        </div> */}
+        <div className="w-full">
+          <YouTubePlayer
+            videoId={preview.youtubeVideoId}
+
+          />
         </div>
 
+
         {/* 📝 TEXT — KEPT */}
-        <div className="p-6 md:p-10 lg:p-14 space-y-6 md:space-y-8">
+        <div className="p-6 md:p-10 lg:p-14 space-y-6 md:space-y-8" style={{ fontSize: "30px" }}>
           <h2 className={`text-xl md:text-5xl font-bold ${theme.text?.title || ""}`}>
             {preview.title}{" "}
             <span style={{ color: brand.colors.primary }}>
